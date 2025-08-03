@@ -1,0 +1,18 @@
+# Node dependencies (if you have Node projects)
+node_modules/
+
+# macOS clutter
+.DS_Store
+
+# Logs
+*.log
+
+# Ignore only backend .env
+/backend/.env
+
+# Ignore ALL .cfg files anywhere
+*.cfg
+
+# Python caches if any models are Python
+__pycache__/
+*.pyc
